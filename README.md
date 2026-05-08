@@ -6,6 +6,20 @@
 
 This repository contains a **Memory Operating System (MOS)** simulation implemented in two phases as part of an Operating Systems course project.
 
+## Index
+
+- [Virtual Machine](#virtual-machine)
+- [Flowchart](#flowchart)
+- [Job Card Format](#job-card-format)
+- [Virtual Machine Instruction Set](#virtual-machine-instruction-set)
+- [Registers and Notation](#registers-and-notation)
+- [Interrupt Table | Error Message Table | MOS Action Table](#interrupt-table--error-message-table--mos-action-table)
+- [Memory Organization : Phase 2](#memory-organization--phase-2)
+- [Memory Organization : Phase 1](#memory-organization--phase-1)
+- [Address Translation](#address-translation)
+
+---
+
 ## Virtual Machine
 
 <p align="center">
